@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Light Mode — crisp ocean blue accent for strong contrast on white */
+:root {
+  color-scheme: light;
+  --canvas: 245 248 252;
+  --surface: 255 255 255;
+  --elevated: 234 241 248;
+  --line: 203 215 230;
+  --ink: 15 23 42;
+  --muted: 71 85 105;
+  --accent: 3 105 161;
+  --accent-strong: 7 89 133;
+  --terminal-bg: 7 16 31;
+}
+
+/* Dark Mode — midnight navy + electric cyan matching the orbital K mark */
+.dark {
+  color-scheme: dark;
+  --canvas: 5 10 24;
+  --surface: 12 20 40;
+  --elevated: 17 28 54;
+  --line: 30 45 79;
+  --ink: 230 238 252;
+  --muted: 143 163 196;
+  --accent: 34 211 238;
+  --accent-strong: 6 182 212;
+  --terminal-bg: 4 8 18;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: rgb(var(--canvas));
+    color: rgb(var(--ink));
+  }
+}

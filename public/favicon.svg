@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 100" fill="none">
+  <rect width="108" height="100" rx="22" fill="#050A18" />
+  <rect x="2" y="2" width="104" height="96" rx="20" stroke="#22D3EE" stroke-opacity="0.24" stroke-width="2" />
+
+  
+  <path d="M30 39 C10 56, 4 74, 16 83 C26 90, 48 82, 66 67 C46 77, 26 82, 20 75 C14 68, 19 54, 30 41 Z" fill="url(#fav-ring-low)" />
+  
+  <path d="M78 30 C90 19, 98 11, 95 7 C90 2, 74 8, 55 20 C73 12, 87 10, 89 14 C91 18, 86 25, 76 32 Z" fill="url(#fav-ring-high)" />
+
+  
+  <path d="M32 23 L46 9 L46 53 L32 67 Z" fill="url(#fav-k-main)" />
+  
+  <path d="M26 78 L72 32 L90 32 L54 64 Z" fill="url(#fav-k-main)" />
+  
+  <path d="M57 67 L73 53 L98 82 L76 82 Z" fill="url(#fav-k-leg)" />
+
+  
+  <circle cx="94" cy="11" r="6" fill="#22D3EE" opacity="0.35" />
+  <circle cx="94" cy="11" r="3.4" fill="#FFFFFF" />
+
+  <defs>
+    <linearGradient id="fav-k-main" x1="26" y1="9" x2="90" y2="78" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00F5FF" />
+      <stop offset="0.55" stop-color="#0EA5E9" />
+      <stop offset="1" stop-color="#2563EB" />
+    </linearGradient>
+    <linearGradient id="fav-k-leg" x1="57" y1="53" x2="98" y2="82" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2563EB" />
+      <stop offset="1" stop-color="#7C3AED" />
+    </linearGradient>
+    <linearGradient id="fav-ring-low" x1="10" y1="40" x2="66" y2="84" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00F0FF" />
+      <stop offset="1" stop-color="#4F46E5" />
+    </linearGradient>
+    <linearGradient id="fav-ring-high" x1="55" y1="20" x2="95" y2="7" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2563EB" />
+      <stop offset="1" stop-color="#00F5FF" />
+    </linearGradient>
+  </defs>
+</svg>
