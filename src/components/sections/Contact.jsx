@@ -95,7 +95,7 @@ export default function Contact() {
   const whatsappDraftUrl = `https://wa.me/${PROFILE.whatsapp}?text=${encodeURIComponent(
     form.message.trim()
       ? `Hi ${PROFILE.heroName}, I'm ${form.name.trim() || "reaching out from your portfolio"} (${form.inquiryType}).\n\n${form.message.trim()}`
-      : `Hi ${PROFILE.heroName}, I saw your portfolio and would like to connect.`
+      : `Hi ${PROFILE.heroName}, I saw your portfolio and I'm reaching out about: ${form.inquiryType}.${form.name.trim() ? ` My name is ${form.name.trim()}.` : ""}`
   )}`;
 
   const handleSubmit = (e) => {
@@ -119,10 +119,6 @@ export default function Contact() {
   };
 
   const handleWhatsAppSubmit = () => {
-    if (!form.name.trim() || !form.message.trim()) {
-      setError("Enter your name and message first, or use the direct WhatsApp button on the right.");
-      return;
-    }
     setError("");
     window.open(whatsappDraftUrl, "_blank", "noopener,noreferrer");
   };
@@ -301,7 +297,7 @@ export default function Contact() {
                 className="inline-flex flex-1 items-center justify-center gap-2 rounded-lg border border-line bg-elevated px-5 py-3 text-sm font-semibold text-ink transition hover:border-accent hover:text-accent sm:flex-none"
               >
                 <WhatsAppIcon className="h-4 w-4 text-accent" />
-                <span>Send via WhatsApp</span>
+                <span>Chat on WhatsApp</span>
               </button>
             </div>
           </motion.form>
